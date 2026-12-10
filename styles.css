@@ -17,6 +17,7 @@
  *   data-bs-theme="dark" を <body> に付与して使用
  * =======================================================*/
 [data-bs-theme="dark"] {
+    --bs-body-bg: #4e4e4e;
     --bs-body-color: #fff;
     --bs-heading-color: #fff;
     --bs-link-color: #fff;
@@ -38,25 +39,6 @@
 /* =========================================================
  * 2) COMPONENTS / UTILITIES（サイト固有の見た目）
  * =======================================================*/
-
-/* グレーの背景にグラデーションで質感を付ける */
-.bg-texture {
-    background:
-        radial-gradient(circle at 20% 20%, rgba(255, 255, 255, .06), transparent 40%),
-        radial-gradient(circle at 80% 0%, rgba(0, 0, 0, .08), transparent 40%),
-        repeating-linear-gradient(45deg, rgba(0, 0, 0, .04) 0 10px, rgba(0, 0, 0, .06) 10px 20px),
-        #4e4e4e;
-    /* ベースのグレー */
-}
-
-/* セクションの左に小さな飾り */
-.section-pill {
-    width: 10px;
-    height: 10px;
-    border-radius: 999px;
-    background: var(--accent);
-    display: inline-block;
-}
 
 /* 動きの軽減が指定されていない場合のカードのホバー演出 */
 @media (prefers-reduced-motion: no-preference) {
